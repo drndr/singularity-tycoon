@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="./fonts/nunito-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/fraunces-bold.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Singularity Tycoon</title>
+    <script type="module" crossorigin src="./assets/index-BuSIspwp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-grCbsdA8.css">
+  </head>
+  <body>
+    <svg width="0" height="0" class="sprite" aria-hidden="true">
+      <symbol id="icon-research" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.6"/><circle cx="19" cy="5" r="2.6"/><circle cx="19" cy="19" r="2.6"/><path d="M7.5 11 16.6 6.2M7.5 13l9.1 4.8"/></symbol>
+      <symbol id="icon-engineering" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2v4M14.5 2v4M9.5 18v4M14.5 18v4M2 9.5h4M2 14.5h4M18 9.5h4M18 14.5h4"/></symbol>
+      <symbol id="icon-business" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V4h7v3M3 13h18"/></symbol>
+      <symbol id="icon-model" viewBox="0 0 24 24"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7ZM3.5 7l8.5 4.7L20.5 7M12 11.7v9.8"/></symbol>
+      <symbol id="icon-back" viewBox="0 0 24 24"><path d="M20 12H4M10.5 5.5 4 12l6.5 6.5"/></symbol>
+      <symbol id="icon-next" viewBox="0 0 24 24"><path d="M4 12h16M13.5 5.5 20 12l-6.5 6.5"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M6.5 3.5 9.4 3l1.9 4.6-2.2 1.8a12 12 0 0 0 5.5 5.5l1.8-2.2 4.6 1.9-.5 2.9a3 3 0 0 1-3.2 2.9C10.2 19.8 4.2 13.8 3.6 6.7A3 3 0 0 1 6.5 3.5Z"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6.5l4 2"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M7.5 13.5h.01M12 13.5h.01M16.5 13.5h.01M7.5 17h.01M12 17h.01M16.5 17h.01"/></symbol>
+      <symbol id="icon-wallet" viewBox="0 0 24 24"><path d="M5 7V5.5L17 3v4M5 7h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8M21 12h-5a2 2 0 0 0 0 4h5"/></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 6C9.5 4 6 4 2.5 5v14c3.5-1 7-1 9.5 1 2.5-2 6-2 9.5-1V5C18 4 14.5 4 12 6ZM12 6v14"/></symbol>
+      <symbol id="icon-dataset" viewBox="0 0 24 24"><path d="m12 3 9.5 4.5L12 12 2.5 7.5ZM2.5 12l9.5 4.5 9.5-4.5M2.5 16.5 12 21l9.5-4.5"/></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 13 5.5 6.5L20.5 4.5"/></symbol>
+      <symbol id="icon-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24"><path d="M7.5 10V7.5a4.5 4.5 0 0 1 9 0V10"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M6 9.5h12a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8.5a2 2 0 0 1 2-2Zm6 4a1.7 1.7 0 0 0-.9 3.1V19h1.8v-2.4a1.7 1.7 0 0 0-.9-3.1Z"/></symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 1.5c1.3 6.3 4.2 9.2 10.5 10.5-6.3 1.3-9.2 4.2-10.5 10.5C10.7 16.2 7.8 13.3 1.5 12 7.8 10.7 10.7 7.8 12 1.5Z"/></symbol>
+      <symbol id="icon-pencil" viewBox="0 0 24 24"><path d="M4.5 16.5 15.5 4.5l4 3.7-11 12-5 1.3ZM13 7.2l4 3.7M4.5 16.5l4 3.7M2.5 22.5h9"/></symbol>
+      <symbol id="icon-disk" viewBox="0 0 24 24"><path d="M4 2.5h13.5l4 4V20a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 20V4A1.5 1.5 0 0 1 4 2.5ZM7 2.5V8h9.5V2.5M13.5 4.5v1.5M6 21.5V13h12v8.5M9 16.5h6"/></symbol>
+      <symbol id="icon-binder" viewBox="0 0 24 24"><path d="M5 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5ZM9 3v18M3 8h3M3 16h3"/></symbol>
+      <symbol id="icon-standings" viewBox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0ZM7 5H3.5c0 3 1 5 4 5M17 5h3.5c0 3-1 5-4 5M12 14v4M8 21h8M9.5 18h5"/></symbol>
+      <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M4.5 22V3M4.5 4.5c5-3 8 2.5 15.5 0v9.5c-7.5 2.5-10.5-3-15.5 0"/></symbol>
+      <symbol id="icon-more" viewBox="0 0 24 24"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l12-7.5Z"/></symbol>
+      <symbol id="icon-pause" viewBox="0 0 24 24"><path stroke-width="4.5" d="M8 6v12M16 6v12"/></symbol>
+    </svg>
+
+    <header id="hud">
+      <div class="tag">
+        <div><strong id="date"></strong><small id="pace"></small></div>
+        <div id="clock" role="group" aria-label="Clock">
+          <button id="pause" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-pause"/></svg></button>
+          <button type="button" data-speed="1">1×</button>
+          <button type="button" data-speed="2">2×</button>
+        </div>
+      </div>
+      <div class="tag"><div><strong id="cash"></strong><small id="bill"></small></div></div>
+      <button class="tag goal" type="button" aria-haspopup="dialog">
+        <span>
+          <svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+            <path d="M13 1Q15 12 25 14Q15 16 13 27Q11 16 1 14Q11 12 13 1Z" fill="#edac3c" stroke="#71411a" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M13 8Q14 13 18 14Q14 15 13 20Q12 15 8 14Q12 13 13 8Z" fill="#fff5c9"/>
+            <path d="M23 1L24 5L28 6L24 7L23 11L22 7L18 6L22 5Z" fill="#ab661b"/>
+          </svg>
+          <strong id="singularity"></strong> Singularity Index
+        </span>
+        <small><i class="bar" aria-hidden="true"><i></i></i><span id="prize"></span></small>
+      </button>
+      <button id="open-standings" class="tag" type="button" aria-haspopup="dialog">
+        <span>
+          <svg class="icon" aria-hidden="true"><use href="#icon-standings"/></svg>
+          <strong id="rank"></strong>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+        </span>
+        <small id="rival"></small>
+      </button>
+      <nav>
+        <button id="music" type="button" aria-label="Music" aria-pressed="false" title="Play music">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17V6l13-3v12M7 10l13-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <ellipse cx="4.8" cy="17.8" rx="3.2" ry="2.7" fill="currentColor"/>
+            <ellipse cx="17.8" cy="15.8" rx="3.2" ry="2.7" fill="currentColor"/>
+            <path class="muted" d="M3 3l18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button id="sfx" type="button" aria-label="Sound effects" aria-pressed="true" title="Mute sound effects">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9.5h4l5-4v13l-5-4H4Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M16.5 8.8a4.5 4.5 0 0 1 0 6.4M19 6.2a8 8 0 0 1 0 11.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path class="muted" d="M3 3l18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button id="open-menu" type="button" aria-label="Menu" title="Menu (Esc)"><svg class="icon" aria-hidden="true"><use href="#icon-more"/></svg></button>
+      </nav>
+      <p id="unsaved" role="alert" hidden>Not saving: storage is blocked</p>
+    </header>
+    <audio id="soundtrack-menu" src="./audio/june-2017.mp3" preload="none" loop></audio>
+    <audio id="soundtrack-play" src="./audio/warm-rhodes-loop.mp3" preload="none" loop></audio>
+
+    <main id="room">
+      <svg viewBox="0 0 1670 941" aria-hidden="true">
+        <image data-hardware="dual-gpu" href="./art/room/dual-gpu.webp" x="424" y="248" width="92" height="138" />
+        <image data-hardware="home-server" href="./art/room/home-server.webp" x="643" y="235" width="88" height="110" />
+        <image data-hardware="external-drive" href="./art/room/external-drive.webp" x="505" y="364" width="48" height="33" transform="rotate(10 529 381)" />
+        <g class="monitor">
+          <path d="M527 270 637 246V315L527 343Z" />
+          <path class="grid" d="M535 331V278M535 331 630 307M535 313 630 289M535 296 630 272" />
+          <polyline pathLength="1" points="535,329 546,319 555,322 566,309 575,312 586,297 595,300 607,282 616,284 630,262" />
+          <polyline class="tip" pathLength="1" points="535,329 546,319 555,322 566,309 575,312 586,297 595,300 607,282 616,284 630,262" />
+        </g>
+        <path class="laptop" d="M1113 291 1136 296M1110 300 1147 308M1107 309 1129 314" />
+      </svg>
+      <i id="researcher"></i>
+      <i class="area" data-desk="computing"></i>
+      <i class="area" data-desk="research"></i>
+      <button id="computing" class="desk" type="button">
+        <strong>Computing desk</strong><span class="status"></span><i class="bar"><i></i></i>
+      </button>
+      <button id="research" class="desk" type="button">
+        <strong>Research desk</strong><span class="status"></span><i class="bar"><i></i></i>
+      </button>
+      <button id="thought" type="button" hidden></button>
+    </main>
+
+    <nav id="dock" aria-label="Lab collections">
+      <div class="rail">
+        <button type="button" data-open="research"><span>Research</span></button>
+        <button type="button" data-open="engineering"><span>Toolkit</span></button>
+        <button type="button" data-open="business"><span>Network</span></button>
+      </div>
+      <div class="rail">
+        <button type="button" data-open="models"><span>Models</span></button>
+      </div>
+    </nav>
+    <section id="bench" aria-label="Project tray" hidden>
+      <button id="bench-close" type="button" aria-label="Clear and close project" title="Clear and close project (Esc)">×</button>
+      <div class="ways">
+        <button type="button" value="train">Train a model</button>
+        <button type="button" value="improve">Improve a model</button>
+      </div>
+      <div class="slots"></div>
+      <div class="plan">
+        <div class="preview" aria-live="polite"></div>
+        <button id="bench-details" type="button">Details</button>
+        <button id="bench-start" class="primary" type="button" hidden></button>
+        <button id="change-dataset" type="button">Change free dataset</button>
+      </div>
+    </section>
+
+    <div id="scrim"></div>
+    <section id="search" aria-labelledby="search-title" hidden>
+      <header>
+        <h2 id="search-title" class="label">Research desk</h2>
+        <button id="search-close" class="close" type="button" aria-label="Close">×</button>
+      </header>
+      <nav aria-label="Research activities">
+        <button type="button" value="investigate"><i class="object computer"></i><span class="label">Investigate</span></button>
+        <button type="button" value="combine"><i class="object sketchbook"></i><span class="label">Design</span></button>
+        <button type="button" value="call"><i class="object telephone"></i><span class="label">Make a call</span></button>
+        <button type="button" value="papers"><i class="object papers"></i><span class="label">Papers</span></button>
+      </nav>
+      <div class="activity"></div>
+    </section>
+
+    <p id="message" role="status"></p>
+    <div id="notices">
+      <aside id="training-progress" aria-label="Training progress" hidden></aside>
+      <aside id="paper" aria-label="New paper" aria-live="polite" hidden></aside>
+    </div>
+    <dialog id="training" aria-labelledby="training-title" aria-describedby="training-note">
+      <div class="notebook">
+        <section class="log">
+          <header></header>
+          <svg viewBox="0 0 350 164" aria-hidden="true">
+            <defs>
+              <pattern id="training-grid" width="17" height="17" patternUnits="userSpaceOnUse">
+                <path stroke="#947859" stroke-opacity=".22" fill="none" d="M17 0H0V17"/>
+              </pattern>
+            </defs>
+            <path fill="url(#training-grid)" d="M1 0H349V139H1Z"/>
+            <path stroke="#81664b" stroke-width="1.7" fill="none" d="M3 3Q2 84 4 139L347 138"/>
+            <path stroke="#88603c" stroke-dasharray="3 5" stroke-width="1.6" d="M229 6V138"/>
+            <g class="curves">
+              <polyline class="practice"/><polyline class="fresh"/>
+              <circle fill="#ae691e" cx="229" r="4"/><circle fill="#166779" cx="229" r="5"/>
+            </g>
+            <g font-size="15" font-weight="800">
+              <text x="239" y="19" fill="#955413">Practice data</text>
+              <text x="239" y="55" fill="#166779">New data</text>
+              <text x="229" y="158" fill="#735438" text-anchor="middle">Today</text>
+            </g>
+            <g class="annotation" fill="#166779">
+              <path stroke="#166779" stroke-width="2" fill="none" d="M151 99Q172 93 178 65M170 72L178 64 182 74"/>
+              <text font-size="17" font-family="Segoe Print, cursive" x="48" y="111" transform="rotate(-6 48 111)">Leveling off</text>
+            </g>
+          </svg>
+          <p id="training-note"></p>
+          <p class="target"></p>
+        </section>
+        <section class="options">
+          <h2 id="training-title" tabindex="-1" autofocus>Keep training?</h2>
+          <div class="outcomes"></div>
+        </section>
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </dialog>
+    <dialog id="start" aria-labelledby="start-title"></dialog>
+    <dialog id="intro" aria-label="June 2017"></dialog>
+    <dialog id="ending" aria-label="The end of the run"></dialog>
+    <dialog id="collection" aria-labelledby="collection-title"></dialog>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <dialog id="found" aria-labelledby="found-title"></dialog>
+    <dialog id="reader" aria-labelledby="reader-title"></dialog>
+  </body>
+</html>
