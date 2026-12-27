@@ -1,7 +1,7 @@
 var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" class="ft-notes"
      role="img" aria-labelledby="ft-title ft-description">
-  <title id="ft-title">One pretrained model, three specializations</title>
-  <desc id="ft-description">Three copies of the same pretrained model are fine-tuned separately. Medical texts train the medical model, legal documents train the legal model, and financial reports train the finance model. The original model stays unchanged.</desc>
+  <title id="ft-title">One pre-trained model, three specializations</title>
+  <desc id="ft-description">Three copies of the same pre-trained model are fine-tuned separately. Medical texts train the medical model, legal documents train the legal model, and financial reports train the finance model. The original model stays unchanged.</desc>
   <style>
     .ft-notes { display: block; width: 100%; fill: #492e1d; font: bold 39px 'Fraunces', Georgia, serif; text-anchor: middle; }
     .ft-notes .ft-note { font: italic 35px Georgia, serif; }
@@ -163,9 +163,9 @@ var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" class="ft-
     </g>
   </g>
   <use href="#ft-stack" transform="translate(600 95) scale(1.38 1)" fill="#bad7e6" stroke="#426988"/>
-  <text class="ft-source" x="600" y="110">Pretrained model</text>
+  <text class="ft-source" x="600" y="110">Pre-trained model</text>
   <path d="M35 588Q530 584 1160 589" fill="none" stroke="#a5774c" stroke-width="2" stroke-dasharray="9 10"/>
-  <text class="ft-note" x="588" y="630">One pretrained model can be adapted to different domains.</text>
+  <text class="ft-note" x="588" y="630">One pre-trained model can be adapted to different domains.</text>
   <rect width="1200" height="650" filter="url(#ft-grain)" opacity=".23" style="mix-blend-mode:multiply"/>
 </svg>
 `;export{e as default};

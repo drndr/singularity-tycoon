@@ -1,7 +1,7 @@
 var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" class="tt-notes"
      role="img" aria-labelledby="tt-title tt-description">
   <title id="tt-title">One text-to-text format for three tasks</title>
-  <desc id="tt-description">During pretraining, a single star replaces “really good” in “The movie was really good”. The model generates the missing phrase. After adaptation, the same review with a translation instruction produces “Der Film war wirklich gut”. With a sentiment instruction, the output is the word “positive”.</desc>
+  <desc id="tt-description">During pre-training, a single star replaces “really good” in “The movie was really good”. The model generates the missing phrase. After adaptation, the same review with a translation instruction produces “Der Film war wirklich gut”. With a sentiment instruction, the output is the word “positive”.</desc>
   <style>
     .tt-notes { display: block; width: 100%; fill: #492e1d; font: bold 41px 'Fraunces', Georgia, serif; }
     .tt-notes .tt-heading { font-size: 43px; }
@@ -151,7 +151,7 @@ var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" class="tt-
   </g>
 
   <g class="tt-scene tt-pretrain">
-    <text class="tt-note" x="1160" y="55" text-anchor="end">Pretraining</text>
+    <text class="tt-note" x="1160" y="55" text-anchor="end">Pre-training</text>
     <use href="#tt-star" transform="translate(478 104) scale(.78)"/>
     <text class="tt-note" x="516" y="115">Placeholder</text>
     <g text-anchor="middle" transform="translate(0 510)">
